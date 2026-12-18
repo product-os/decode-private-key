@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update actions/create-github-app-token action to v3.5.0
+      hash: 3c3eab66e8fb2e8432c61267e04ee7baace29565
+      body: |
+        Update actions/create-github-app-token from 3.4.0 to 3.5.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.0.6
+  title: ""
+  date: 2026-12-18T16:38:45.120Z
+- commits:
     - subject: Update actions/create-github-app-token action to v3.4.0
       hash: 515a04b2db01a3df938f3fc75788bce3e4bb8806
       body: |
